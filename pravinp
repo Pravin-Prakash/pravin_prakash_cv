@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Name - Portfolio</title>
+  <style>
+    body { font-family: Arial; margin: 0; }
+    header { background: #222; color: white; padding: 2rem; text-align: center; }
+    section { padding: 2rem; max-width: 900px; margin: auto; }
+    .card { background: #f4f4f4; padding: 1rem; margin: 10px 0; border-radius: 8px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p>Data Scientist | ML Engineer</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>Write about yourself</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="card">Python</div>
+  <div class="card">Machine Learning</div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Project Name</h3>
+    <p>Description</p>
+  </div>
+</section>
+
+</body>
+</html>
